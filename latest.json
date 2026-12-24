@@ -1,21 +1,19 @@
 {
-  "build": 47,
+  "build": 49,
   "news": {
     "en": [
-      "Add any number of tracks to every group with +",
-      "The mix lets layers share the place of one track",
-      "Fold groups in the timeline",
-      "Scissors, eraser, glue, and a tool that chooses a part of clips",
-      "Take out pauses, move single hits, stretch and repeat recordings",
-      "Recordings follow when the tempo of the song changes"
+      "Sound report in the mix panel: says what stands out, and writes all levels to send",
+      "Dynamic bands in the equaliser: pull the small ring below a band down",
+      "The mix tames harsh moments of guitars, cymbals and vocals only when they come",
+      "Space and undo also work while the window of a built-in processor is in front",
+      "Add any number of tracks to every group with +"
     ],
     "tr": [
-      "Her gruba + ile istediğin kadar kanal ekle",
-      "Mixte katmanlar tek kanalın yerini paylaşır",
-      "Grupları kapatıp aç",
-      "Makas, silgi, yapıştırıcı ve kliplerin bir parçasını seçme aracı",
-      "Sessizlikleri sil, tek vuruşu kaydır, kayıtları uzat ve tekrarla",
-      "Şarkının temposu değişince kayıtlar da uyar"
+      "Mix panelinde ses raporu: göze çarpanları söyler, bütün seviyeleri göndermen için yazar",
+      "Ekolayzerde dinamik bantlar: bandın altındaki küçük halkayı aşağı çek",
+      "Mix gitar, zil ve vokalin sert anlarını yalnızca geldiklerinde yumuşatır",
+      "Boşluk tuşu ve geri alma, yerleşik işlemcilerin penceresi öndeyken de çalışır",
+      "Her gruba + ile istediğin kadar kanal ekle"
     ]
   }
 }
