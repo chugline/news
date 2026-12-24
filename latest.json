@@ -1,21 +1,21 @@
 {
-  "build": 46,
+  "build": 47,
   "news": {
     "en": [
+      "Add any number of tracks to every group with +",
+      "The mix lets layers share the place of one track",
+      "Fold groups in the timeline",
       "Scissors, eraser, glue, and a tool that chooses a part of clips",
-      "Take the pauses out of recordings, and see before what goes",
-      "Move single hits of a guitar by hand",
-      "Recordings follow when the tempo of the song changes",
-      "Stretch, reverse and repeat clips, and set their level",
-      "Edit the rhythm guitars together"
+      "Take out pauses, move single hits, stretch and repeat recordings",
+      "Recordings follow when the tempo of the song changes"
     ],
     "tr": [
+      "Her gruba + ile istediğin kadar kanal ekle",
+      "Mixte katmanlar tek kanalın yerini paylaşır",
+      "Grupları kapatıp aç",
       "Makas, silgi, yapıştırıcı ve kliplerin bir parçasını seçme aracı",
-      "Kayıtlardaki sessizlikleri önce gör, sonra sil",
-      "Gitarın tek bir vuruşunu elle kaydır",
-      "Şarkının temposu değişince kayıtlar da uyar",
-      "Klipleri uzat, ters çevir, tekrarla, seviyesini ayarla",
-      "Ritim gitarlarını birlikte düzenle"
+      "Sessizlikleri sil, tek vuruşu kaydır, kayıtları uzat ve tekrarla",
+      "Şarkının temposu değişince kayıtlar da uyar"
     ]
   }
 }
