@@ -1,19 +1,21 @@
 {
-  "build": 43,
+  "build": 46,
   "news": {
     "en": [
       "Scissors, eraser, glue, and a tool that chooses a part of clips",
-      "Cut away one side of the playhead, or delete and close the gap",
-      "Edit the rhythm guitars together",
-      "Choose the grid, or switch it off",
-      "Fixed: Chugline did not open when a packed song was double-clicked"
+      "Take the pauses out of recordings, and see before what goes",
+      "Move single hits of a guitar by hand",
+      "Recordings follow when the tempo of the song changes",
+      "Stretch, reverse and repeat clips, and set their level",
+      "Edit the rhythm guitars together"
     ],
     "tr": [
       "Makas, silgi, yapıştırıcı ve kliplerin bir parçasını seçme aracı",
-      "Çalma çizgisinin bir tarafını at ya da sil ve boşluğu kapat",
-      "Ritim gitarlarını birlikte düzenle",
-      "Izgarayı seç ya da kapat",
-      "Düzeltildi: paketlenmiş şarkıya çift tıklayınca program açılmıyordu"
+      "Kayıtlardaki sessizlikleri önce gör, sonra sil",
+      "Gitarın tek bir vuruşunu elle kaydır",
+      "Şarkının temposu değişince kayıtlar da uyar",
+      "Klipleri uzat, ters çevir, tekrarla, seviyesini ayarla",
+      "Ritim gitarlarını birlikte düzenle"
     ]
   }
 }
