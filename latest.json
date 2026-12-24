@@ -1,19 +1,21 @@
 {
-  "build": 49,
+  "build": 51,
   "news": {
     "en": [
-      "Sound report in the mix panel: says what stands out, and writes all levels to send",
-      "Dynamic bands in the equaliser: pull the small ring below a band down",
-      "The mix tames harsh moments of guitars, cymbals and vocals only when they come",
-      "Space and undo also work while the window of a built-in processor is in front",
-      "Add any number of tracks to every group with +"
+      "Tune clean vocals: open the clip, choose the key, press Tune, or drag single notes",
+      "Let a second voice follow the timing of the lead: Sing along",
+      "Record the moves of faders and knobs while the song plays",
+      "Copy plugins between tracks, keep whole chains, choose what a compressor reacts to",
+      "MIDI files keep their bends, and you can draw them below the notes",
+      "Phase, mono, colours, sorting tracks by dragging, and a list of steps to undo"
     ],
     "tr": [
-      "Mix panelinde ses raporu: göze çarpanları söyler, bütün seviyeleri göndermen için yazar",
-      "Ekolayzerde dinamik bantlar: bandın altındaki küçük halkayı aşağı çek",
-      "Mix gitar, zil ve vokalin sert anlarını yalnızca geldiklerinde yumuşatır",
-      "Boşluk tuşu ve geri alma, yerleşik işlemcilerin penceresi öndeyken de çalışır",
-      "Her gruba + ile istediğin kadar kanal ekle"
+      "Clean vokali akortla: klibi aç, tonu seç, Akortla'ya bas ya da tek tek notaları sürükle",
+      "İkinci vokali ana vokalin zamanlamasına uydur: Vokale uydur",
+      "Şarkı çalarken fader ve düğme hareketlerini kaydet",
+      "Eklentileri kanallar arasında kopyala, zincirleri sakla, kompresörün neye tepki vereceğini seç",
+      "MIDI dosyalarındaki bend'ler korunur, notaların altında çizebilirsin",
+      "Faz, mono, renk, kanalları sürükleyerek sıralama ve geri alma listesi"
     ]
   }
 }
