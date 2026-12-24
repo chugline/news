@@ -1,21 +1,19 @@
 {
-  "build": 42,
+  "build": 43,
   "news": {
     "en": [
-      "New songs can begin with your own plugins and settings",
-      "Add audio files by dropping them on the tracks",
-      "Name the parts of a song, and move, repeat or loop them",
-      "Kick, snare, toms and cymbals get tracks of their own when you mix",
-      "Compare before and after, and adjust the mix in plain words",
-      "Turkish interface, sharing, and a plugin that crashes no longer ends the application"
+      "Scissors, eraser, glue, and a tool that chooses a part of clips",
+      "Cut away one side of the playhead, or delete and close the gap",
+      "Edit the rhythm guitars together",
+      "Choose the grid, or switch it off",
+      "Fixed: Chugline did not open when a packed song was double-clicked"
     ],
     "tr": [
-      "Yeni şarkılar kendi eklentilerin ve ayarlarınla başlayabilir",
-      "Ses dosyalarını kanalların üstüne bırakarak ekle",
-      "Şarkının bölümlerini adlandır, taşı, tekrarla ya da döngüye al",
-      "Mixte kick, snare, tom ve ziller kendi kanallarına ayrılır",
-      "Mixten öncesini ve sonrasını karşılaştır, mixi sade sözlerle ayarla",
-      "Türkçe arayüz, paylaşma ve çökünce programı kapatmayan eklentiler"
+      "Makas, silgi, yapıştırıcı ve kliplerin bir parçasını seçme aracı",
+      "Çalma çizgisinin bir tarafını at ya da sil ve boşluğu kapat",
+      "Ritim gitarlarını birlikte düzenle",
+      "Izgarayı seç ya da kapat",
+      "Düzeltildi: paketlenmiş şarkıya çift tıklayınca program açılmıyordu"
     ]
   }
 }
