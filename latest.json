@@ -1,21 +1,15 @@
 {
-  "build": 51,
+  "build": 53,
   "news": {
     "en": [
-      "Tune clean vocals: open the clip, choose the key, press Tune, or drag single notes",
-      "Let a second voice follow the timing of the lead: Sing along",
-      "Record the moves of faders and knobs while the song plays",
-      "Copy plugins between tracks, keep whole chains, choose what a compressor reacts to",
-      "MIDI files keep their bends, and you can draw them below the notes",
-      "Phase, mono, colours, sorting tracks by dragging, and a list of steps to undo"
+      "Fixed: the mix could stop for good in its last step, and Cancel did nothing",
+      "Mixing shows percent, step, what it is doing and how long it has taken",
+      "The bar is lit for as long as work goes on, and Cancel is heard at once"
     ],
     "tr": [
-      "Clean vokali akortla: klibi aç, tonu seç, Akortla'ya bas ya da tek tek notaları sürükle",
-      "İkinci vokali ana vokalin zamanlamasına uydur: Vokale uydur",
-      "Şarkı çalarken fader ve düğme hareketlerini kaydet",
-      "Eklentileri kanallar arasında kopyala, zincirleri sakla, kompresörün neye tepki vereceğini seç",
-      "MIDI dosyalarındaki bend'ler korunur, notaların altında çizebilirsin",
-      "Faz, mono, renk, kanalları sürükleyerek sıralama ve geri alma listesi"
+      "Düzeldi: mix son adımda tamamen takılabiliyor, İptal de çalışmıyordu",
+      "Mix sırasında yüzde, adım, o an yapılan iş ve geçen süre görünüyor",
+      "İş sürdükçe bar parlıyor, İptal'e basınca hemen duruyor"
     ]
   }
 }
