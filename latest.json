@@ -1,0 +1,21 @@
+{
+  "build": 42,
+  "news": {
+    "en": [
+      "New songs can begin with your own plugins and settings",
+      "Add audio files by dropping them on the tracks",
+      "Name the parts of a song, and move, repeat or loop them",
+      "Kick, snare, toms and cymbals get tracks of their own when you mix",
+      "Compare before and after, and adjust the mix in plain words",
+      "Turkish interface, sharing, and a plugin that crashes no longer ends the application"
+    ],
+    "tr": [
+      "Yeni şarkılar kendi eklentilerin ve ayarlarınla başlayabilir",
+      "Ses dosyalarını kanalların üstüne bırakarak ekle",
+      "Şarkının bölümlerini adlandır, taşı, tekrarla ya da döngüye al",
+      "Mixte kick, snare, tom ve ziller kendi kanallarına ayrılır",
+      "Mixten öncesini ve sonrasını karşılaştır, mixi sade sözlerle ayarla",
+      "Türkçe arayüz, paylaşma ve çökünce programı kapatmayan eklentiler"
+    ]
+  }
+}
