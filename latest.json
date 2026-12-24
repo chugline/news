@@ -1,15 +1,17 @@
 {
-  "build": 53,
+  "build": 56,
   "news": {
     "en": [
-      "Fixed: the mix could stop for good in its last step, and Cancel did nothing",
-      "Mixing shows percent, step, what it is doing and how long it has taken",
-      "The bar is lit for as long as work goes on, and Cancel is heard at once"
+      "Guitar Pro 7 and 8 files open directly: drop the .gp file on the window",
+      "Drums, bass and guitars find their tracks, with tempo and section names",
+      "Palm mutes, harmonics and slides stay on the notes, and can be changed in the editor",
+      "Techniques: type the switch notes of your virtual guitar once, Chugline writes them"
     ],
     "tr": [
-      "Düzeldi: mix son adımda tamamen takılabiliyor, İptal de çalışmıyordu",
-      "Mix sırasında yüzde, adım, o an yapılan iş ve geçen süre görünüyor",
-      "İş sürdükçe bar parlıyor, İptal'e basınca hemen duruyor"
+      "Guitar Pro 7 ve 8 dosyaları doğrudan açılıyor: .gp dosyasını pencereye bırak",
+      "Davul, bas ve gitarlar kendi kanallarına gidiyor, tempo ve bölümler de geliyor",
+      "Palm mute, harmonik ve slide notaların üstünde kalıyor, düzenleyicide değiştirebilirsin",
+      "Teknikler: sanal gitarının teknik notalarını bir kez yaz, gerisini Chugline koyar"
     ]
   }
 }
