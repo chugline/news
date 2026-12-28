@@ -1,15 +1,17 @@
 {
-  "build": 58,
+  "build": 59,
   "news": {
     "en": [
-      "Right-click a plugin to change it: the new one takes its place in the chain",
-      "A power sign on the left of every plugin switches it off and on, the arrow on the right changes it",
-      "Alt and a click on a plugin switches it off and on too"
+      "Export only a part of the song: draw a loop, right-click it, and choose Export these bars",
+      "Named parts can be exported the same way, with a right-click on their name",
+      "Muted tracks stay out, and with solo only the soloed tracks are in the file",
+      "A mix that is too loud for a file is exported a little quieter instead of failing"
     ],
     "tr": [
-      "Eklentiye sağ tıklayıp değiştirebilirsin: yenisi zincirde aynı yere geçer",
-      "Her eklentinin solundaki güç simgesi onu kapatıp açar, sağındaki ok değiştirir",
-      "Eklentiye Alt ile tıklamak da onu kapatıp açar"
+      "Şarkının yalnızca bir bölümünü dışa aktar: döngü çiz, sağ tıkla, Bu ölçüleri dışa aktar'ı seç",
+      "Adı olan bölümler de aynı şekilde, adlarına sağ tıklayarak dışa aktarılıyor",
+      "Susturulan kanallar dosyaya girmez, solo varsa yalnızca solodakiler girer",
+      "Dosyaya sığmayacak kadar yüksek bir mix artık hata vermiyor, biraz kısılarak aktarılıyor"
     ]
   }
 }
