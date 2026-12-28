@@ -1,17 +1,15 @@
 {
-  "build": 56,
+  "build": 58,
   "news": {
     "en": [
-      "Guitar Pro 7 and 8 files open directly: drop the .gp file on the window",
-      "Drums, bass and guitars find their tracks, with tempo and section names",
-      "Palm mutes, harmonics and slides stay on the notes, and can be changed in the editor",
-      "Techniques: type the switch notes of your virtual guitar once, Chugline writes them"
+      "Right-click a plugin to change it: the new one takes its place in the chain",
+      "A power sign on the left of every plugin switches it off and on, the arrow on the right changes it",
+      "Alt and a click on a plugin switches it off and on too"
     ],
     "tr": [
-      "Guitar Pro 7 ve 8 dosyaları doğrudan açılıyor: .gp dosyasını pencereye bırak",
-      "Davul, bas ve gitarlar kendi kanallarına gidiyor, tempo ve bölümler de geliyor",
-      "Palm mute, harmonik ve slide notaların üstünde kalıyor, düzenleyicide değiştirebilirsin",
-      "Teknikler: sanal gitarının teknik notalarını bir kez yaz, gerisini Chugline koyar"
+      "Eklentiye sağ tıklayıp değiştirebilirsin: yenisi zincirde aynı yere geçer",
+      "Her eklentinin solundaki güç simgesi onu kapatıp açar, sağındaki ok değiştirir",
+      "Eklentiye Alt ile tıklamak da onu kapatıp açar"
     ]
   }
 }
