@@ -1,17 +1,21 @@
 {
-  "build": 59,
+  "build": 60,
   "news": {
     "en": [
-      "Export only a part of the song: draw a loop, right-click it, and choose Export these bars",
-      "Named parts can be exported the same way, with a right-click on their name",
-      "Muted tracks stay out, and with solo only the soloed tracks are in the file",
-      "A mix that is too loud for a file is exported a little quieter instead of failing"
+      "Transitions: right-click a bar number and choose from 33, such as riser, tape stop, stutter, pitch shift or a siren",
+      "Double-click one for its sliders. Listen plays around it again and again",
+      "Each can be for the whole mix, a group, or single tracks such as only the rhythm guitars",
+      "Sounds are made as loud as they should be beside your music",
+      "Ready sets for a breakdown, a chorus and a quiet part",
+      "Undo after an autosave works at the first press again"
     ],
     "tr": [
-      "Şarkının yalnızca bir bölümünü dışa aktar: döngü çiz, sağ tıkla, Bu ölçüleri dışa aktar'ı seç",
-      "Adı olan bölümler de aynı şekilde, adlarına sağ tıklayarak dışa aktarılıyor",
-      "Susturulan kanallar dosyaya girmez, solo varsa yalnızca solodakiler girer",
-      "Dosyaya sığmayacak kadar yüksek bir mix artık hata vermiyor, biraz kısılarak aktarılıyor"
+      "Geçiş efektleri: ölçü numarasına sağ tıkla, 33 efektten seç: riser, tape stop, stutter, pitch shift, siren ve dahası",
+      "Ayarları için efekte çift tıkla. Dinle düğmesi geçişin çevresini tekrar tekrar çalar",
+      "Efekt bütün mix'e, bir gruba ya da tek tek kanallara, örneğin sadece ritim gitarlara uygulanabilir",
+      "Eklenen sesin seviyesi çevresindeki müziğe göre ayarlanır",
+      "Breakdown, nakarat ve sakin bölüm için hazır setler",
+      "Otomatik kayıttan sonra geri al artık ilk basışta çalışıyor"
     ]
   }
 }
