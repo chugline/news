@@ -1,21 +1,21 @@
 {
-  "build": 60,
+  "build": 61,
   "news": {
     "en": [
-      "Transitions: right-click a bar number and choose from 33, such as riser, tape stop, stutter, pitch shift or a siren",
-      "Double-click one for its sliders. Listen plays around it again and again",
-      "Each can be for the whole mix, a group, or single tracks such as only the rhythm guitars",
-      "Sounds are made as loud as they should be beside your music",
-      "Ready sets for a breakdown, a chorus and a quiet part",
-      "Undo after an autosave works at the first press again"
+      "Add effect, above the tracks: transitions without a right-click, also at any place",
+      "The automatic grid gets finer with the zoom, down to 1/128, and is drawn over the clips",
+      "The tempo can change gradually: click the tempo at the top and choose over how many bars",
+      "Recordings with a change of tempo in them follow beat by beat",
+      "The delay follows the tempo with a note such as 1/8 dotted. Run the mix again to use it",
+      "Stretched palm mutes are no longer heard twice"
     ],
     "tr": [
-      "Geçiş efektleri: ölçü numarasına sağ tıkla, 33 efektten seç: riser, tape stop, stutter, pitch shift, siren ve dahası",
-      "Ayarları için efekte çift tıkla. Dinle düğmesi geçişin çevresini tekrar tekrar çalar",
-      "Efekt bütün mix'e, bir gruba ya da tek tek kanallara, örneğin sadece ritim gitarlara uygulanabilir",
-      "Eklenen sesin seviyesi çevresindeki müziğe göre ayarlanır",
-      "Breakdown, nakarat ve sakin bölüm için hazır setler",
-      "Otomatik kayıttan sonra geri al artık ilk basışta çalışıyor"
+      "Kanalların üstünde Efekt ekle düğmesi: geçiş efektleri sağ tıklamadan, istediğin yere",
+      "Otomatik ızgara yakınlaştıkça 1/128'e kadar iniyor, çizgiler kliplerin üstünde de görünüyor",
+      "Tempo yavaş yavaş değişebiliyor: üstteki tempoya tıkla, kaç ölçüde geçeceğini seç",
+      "İçinde tempo değişen kayıtlar artık vuruş vuruş uyuyor",
+      "Delay 1/8 noktalı gibi bir notayla tempoyu izliyor. Kullanmak için Mix'i yeniden çalıştır",
+      "Uzatılan palm mute'lar artık çift vuruş gibi duyulmuyor"
     ]
   }
 }
