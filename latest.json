@@ -1,21 +1,15 @@
 {
-  "build": 61,
+  "build": 64,
   "news": {
     "en": [
-      "Add effect, above the tracks: transitions without a right-click, also at any place",
-      "The automatic grid gets finer with the zoom, down to 1/128, and is drawn over the clips",
-      "The tempo can change gradually: click the tempo at the top and choose over how many bars",
-      "Recordings with a change of tempo in them follow beat by beat",
-      "The delay follows the tempo with a note such as 1/8 dotted. Run the mix again to use it",
-      "Stretched palm mutes are no longer heard twice"
+      "A finished song can be taken apart into vocals, guitars, bass and drums: menu of the song, or right-click a clip, then Recording",
+      "It uses your graphics card when that is strong enough, and the processor otherwise",
+      "The installation fetches 0.9 GB for it, once. Later updates do not"
     ],
     "tr": [
-      "Kanalların üstünde Efekt ekle düğmesi: geçiş efektleri sağ tıklamadan, istediğin yere",
-      "Otomatik ızgara yakınlaştıkça 1/128'e kadar iniyor, çizgiler kliplerin üstünde de görünüyor",
-      "Tempo yavaş yavaş değişebiliyor: üstteki tempoya tıkla, kaç ölçüde geçeceğini seç",
-      "İçinde tempo değişen kayıtlar artık vuruş vuruş uyuyor",
-      "Delay 1/8 noktalı gibi bir notayla tempoyu izliyor. Kullanmak için Mix'i yeniden çalıştır",
-      "Uzatılan palm mute'lar artık çift vuruş gibi duyulmuyor"
+      "Bitmiş bir şarkı vokal, gitar, bas ve davula ayrılabiliyor: şarkı menüsünden ya da klibe sağ tıklayıp Kayıt",
+      "Ekran kartın yeterince güçlüyse onu, değilse işlemciyi kullanıyor",
+      "Kurulum bunun için bir kez 0.9 GB indiriyor. Sonraki güncellemeler indirmiyor"
     ]
   }
 }
